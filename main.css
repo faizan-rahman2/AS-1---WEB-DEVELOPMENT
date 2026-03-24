@@ -35,3 +35,61 @@ footer{
     display: block;
     border-top: 2px solid black;
 }
+
+.smiley {
+    width: 120px;
+    height: 120px;
+    background: rgb(120, 123, 127); 
+    border: 4px solid #000; 
+    border-radius: 50%;
+    position: relative;
+    margin: 20px auto;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+.eye {
+    width: 15px;
+    height: 15px;
+    background: #000; 
+    border-radius: 50%;
+    position: absolute;
+    top: 35px;
+}
+
+.eye.left {
+    left: 25px;
+}
+
+.eye.right {
+    right: 25px;
+}
+
+.mouth {
+    width: 60px;
+    height: 30px;
+    border-bottom: 4px solid #000;
+    border-radius: 0 0 40px 40px;
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: smile 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes smile {
+    0%, 100% {
+        height: 25px;
+    }
+    50% {
+        height: 35px;
+    }
+}
