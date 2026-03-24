@@ -1,0 +1,37 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+}
+header{
+    background-color: rgb(104, 106, 108);
+    color: black;
+    font-size: 30px;
+    padding: 20px;
+    text-align: center;
+    grid-area: header;
+}
+
+main{
+    background-color: rgb(120, 123, 127);
+    grid-area: main;
+    padding: 20px;
+    display: block;
+    border-top: 2px solid black;
+}
+aside{
+    background-color: rgb(120, 123, 127);
+    grid-area: aside;
+    padding: 20px;
+    display: block;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 10px 15px;
+    border-top: 2px solid black;
+}
+footer{
+    color: black;
+    background-color:rgb(104, 106, 108) ;
+    grid-area: footer;
+    padding: 20px;
+    display: block;
+    border-top: 2px solid black;
+}
